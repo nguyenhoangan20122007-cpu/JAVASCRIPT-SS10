@@ -1,0 +1,1 @@
+ôi thầy ơi em kh hiểu đề bài này
